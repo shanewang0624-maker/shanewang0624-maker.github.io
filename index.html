@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="永久保存直播口播文案、选题稿和成稿页面的归档库。" />
+  <title>文案归档库</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --paper: #fffefa;
+      --ink: #1f2328;
+      --muted: #6b7280;
+      --line: rgba(31, 35, 40, 0.13);
+      --accent: #b35c3d;
+      --accent-soft: rgba(179, 92, 61, 0.1);
+      --shadow: 0 20px 55px rgba(42, 38, 31, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: linear-gradient(180deg, #fbfaf7 0%, var(--bg) 100%);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    main {
+      width: min(100%, 920px);
+      margin: 0 auto;
+      padding: 42px 18px 64px;
+    }
+
+    header {
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(32px, 5vw, 54px);
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+
+    .summary {
+      max-width: 680px;
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .article-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .article {
+      display: block;
+      padding: 20px;
+      color: inherit;
+      text-decoration: none;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--paper);
+      box-shadow: var(--shadow);
+      transition: transform 160ms ease, border-color 160ms ease;
+    }
+
+    .article:hover {
+      transform: translateY(-2px);
+      border-color: rgba(179, 92, 61, 0.36);
+    }
+
+    .article time {
+      display: inline-flex;
+      margin-bottom: 10px;
+      padding: 3px 8px;
+      color: var(--accent);
+      border-radius: 999px;
+      background: var(--accent-soft);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .article h2 {
+      margin: 0;
+      font-size: 22px;
+      line-height: 1.32;
+      letter-spacing: 0;
+    }
+
+    .article p {
+      margin: 8px 0 0;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Copywriting Archive</p>
+      <h1>文案归档库</h1>
+      <p class="summary">这里长期保存每一条文案。以后新文章会继续追加到这个仓库，不需要为每篇新建仓库。</p>
+    </header>
+
+    <section class="article-list" aria-label="文案列表">
+      <a class="article" href="articles/2026-06-01-huaxinjian-white-dress-live-script/">
+        <time datetime="2026-06-01">2026-06-01</time>
+        <h2>花信笺小白裙｜直播口播文案</h2>
+        <p>卖点判断与完整版口播。</p>
+      </a>
+    </section>
+  </main>
+</body>
+</html>
